@@ -1,9 +1,11 @@
-# Chen Wenzhe | AI Application Engineering Portfolio
+# Chen Wenzhe | AI Delivery & Digital Solutions
 
 [中文](./README.md) | **English**
 
-**2027 Master's Candidate · AI Application Engineer**  
-Experience across public-service SaaS, enterprise digitization, and AI applications, combining requirements work and solution design with Go/Python backend development.
+**2027 Master's Candidate · Targeting AI Application Delivery and Digital Solutions**  
+With a CS bachelor's degree and a 2027 master's degree in progress, I have worked on public-service SaaS, enterprise digitization, and AI applications. My focus spans requirements discovery, process design, solution planning, implementation, user training, and issue resolution, supported by RAG, agents, and Go/Python development.
+
+**Related roles:** ToB implementation / customer success and B2B AI product roles.
 
 🌐 **Portfolio:** [cwz-cyber.github.io](https://cwz-cyber.github.io)
 
@@ -35,4 +37,5 @@ Experience across public-service SaaS, enterprise digitization, and AI applicati
 
 ## Focus Areas
 
-`LangGraph` `Dify` `RAG` `Agent` `FastAPI` `Go` `Gin` `MySQL` `Redis` `Docker`
+- **Solution delivery:** Requirements discovery, process mapping, solution design, implementation, and user training.
+- **Technical foundation:** `LangGraph` `Dify` `RAG` `Agent` `FastAPI` `Go` `Gin` `MySQL` `Redis` `Docker`.
