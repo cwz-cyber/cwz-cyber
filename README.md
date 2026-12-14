@@ -1,9 +1,11 @@
-# 陈文哲｜AI 应用开发作品集
+# 陈文哲｜AI 应用交付与数字化解决方案
 
 **中文**｜[English](./README_EN.md)
 
-**2027 届硕士 · AI 应用开发工程师**  
-参与政企 SaaS、企业数字化与 AI 应用项目，兼具需求沟通、方案设计和 Go / Python 后端开发经验。
+**2027 届硕士 · 主攻 AI 应用交付 / 数字化解决方案**  
+计算机本科、2027 届硕士在读，参与政企 SaaS、企业数字化和 AI 应用项目。能够从需求调研、流程梳理与方案设计，推进到系统实施、用户培训和问题闭环；以 RAG、Agent 与 Go / Python 开发经验支撑落地。
+
+**相关方向：** ToB 实施交付 / 客户成功、B 端 AI 产品。
 
 🌐 **在线作品集：** [cwz-cyber.github.io](https://cwz-cyber.github.io)
 
@@ -33,6 +35,7 @@
 
 - **OpenViking：** 复现语义检索异常并提交复现步骤与根因分析：[Issue #4336](https://github.com/volcengine/OpenViking/issues/4336)。
 
-## 技术方向
+## 能力方向
 
-`LangGraph` `Dify` `RAG` `Agent` `FastAPI` `Go` `Gin` `MySQL` `Redis` `Docker`
+- **方案与交付：** 需求调研、流程建模、方案设计、系统实施、用户培训。
+- **技术支撑：** `LangGraph` `Dify` `RAG` `Agent` `FastAPI` `Go` `Gin` `MySQL` `Redis` `Docker`。
